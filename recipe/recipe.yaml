@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mimesis
-  version: 22.2.0
+  version: "23.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 7cd7d9dadd226129fd8bc6039fb0ff9b58efb2b4001022357f69381208e1df68
+  sha256: e322f1896dae7b3438813195495c78879f4058949b5f1f21f2fd51a5445d500d
 
 build:
   number: 0
